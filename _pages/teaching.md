@@ -7,11 +7,11 @@ author_profile: true
 
 **University of Lausanne, Switzerland**, 
   * Assistant in courses:
-    * Géologie Structurale - BSc. level (50h) - autumn semester 2024; 2025
+    * Géologie Structurale - BSc. level (50h) - autumn semester 2024; 2025; 2026
 
   * Field courses:
-    *  Camp de terrain - Géologie Structurale, BSc. level (48h) – spring 2023; 2024; 2025
-    *  From outcrop to 3D model, MSc. level (10h) – spring 2023; 2024; 2025
+    *  Camp de terrain - Géologie Structurale, BSc. level (48h) – spring 2023; 2024; 2025; 2026
+    *  From outcrop to 3D model, MSc. level (10h) – spring 2023; 2024; 2025; 2026
     *  Mountain Belts on the Field: Jura Mountains MSc. level (10h) – spring 2025
 
 **Petrobras Corporative University, Brazil**
