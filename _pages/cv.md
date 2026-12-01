@@ -15,7 +15,7 @@ Education
 * M.Sc. in Basin Analysis, University of the State of Rio de Janeiro, 2018
 * B.Sc. in Geological Engineering, Federal University and School of Mines of Ouro Preto, 2012
 
-Work experience
+Industry experience
 ======
 * PETROBRAS – Santos Business Unit	2018 – 2022
   * Senior Geologist – Geomodeller of presalt carbonates reservoirs (40h/week)
